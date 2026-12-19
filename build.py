@@ -13,7 +13,7 @@ import markdown
 ROOT = Path(__file__).parent
 CONTENT = ROOT / "content"
 OUT = ROOT / "_site"
-SITE_URL = "https://neurixone.github.io/developers"
+SITE_URL = "https://developers.neurixone.com"
 
 
 def parse(path):
