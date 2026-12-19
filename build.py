@@ -13,7 +13,7 @@ import markdown
 ROOT = Path(__file__).parent
 CONTENT = ROOT / "content"
 OUT = ROOT / "_site"
-SITE_URL = "https://developers.neurixone.com"
+SITE_URL = "https://neurixone.github.io/developers"
 
 
 def parse(path):
@@ -100,7 +100,6 @@ def main():
         target = OUT / p["rel"]
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(render_page(p["meta"], body, p["rel"], pages), encoding="utf-8")
-    (OUT / "CNAME").write_text("developers.neurixone.com\n")
     (OUT / ".nojekyll").write_text("")
     urls = "".join(f"<url><loc>{SITE_URL}/{p['rel']}</loc></url>" for p in pages)
     (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')

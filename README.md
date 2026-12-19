@@ -1,6 +1,6 @@
 # NeurixOne Developers
 
-Source for **[developers.neurixone.com](https://developers.neurixone.com)**, the home for NeurixOne guides, templates and developer tools.
+Source for the **[NeurixOne developer site](https://neurixone.github.io/developers/)**, the home for NeurixOne guides, templates and developer tools.
 
 ## Run it locally
 
